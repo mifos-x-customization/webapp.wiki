@@ -27,6 +27,6 @@ To access the UI you need to deploy it locally.
 
 You need to copy the build folder under apache2 html directory which is in `/var/www/ `
 
-6. Now you can simply access it using the API .
+6. Now you can simply access it using the IP .
 
 Thanks 
